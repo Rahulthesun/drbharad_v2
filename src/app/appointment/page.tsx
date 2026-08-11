@@ -170,7 +170,7 @@ export default function Appointment() {
                 <div className="bg-white rounded-xl border-2 border-gray-200 mb-6 overflow-hidden">
                   {/* 4. Fixed <img> tag */}
                   <Image
-                    src="/assests/drbharads_updatedqr.png" 
+                    src="/assests/whatsappqr.png" 
                     alt="WhatsApp QR Code"
                     width={400}
                     height={400}
